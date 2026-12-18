@@ -1,0 +1,1 @@
+export default { content:["./src/**/*.{ts,tsx}"], theme:{extend:{colors:{navy:{950:"#070d1a",900:"#0c1628",800:"#12213b"},sahp:{blue:"#3f7fc4",gold:"#b89a3c",goldlt:"#d9bf6a"}},fontFamily:{display:["Oswald","sans-serif"],body:["Source Sans 3","sans-serif"]}}}};
